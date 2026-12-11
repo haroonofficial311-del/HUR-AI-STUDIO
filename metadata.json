@@ -1,0 +1,6 @@
+{
+  "name": "HUR Creator AI",
+  "description": "All-in-one AI content creation studio for scripts, images, video editing, auto captions, voiceovers, Shorts, and creator planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

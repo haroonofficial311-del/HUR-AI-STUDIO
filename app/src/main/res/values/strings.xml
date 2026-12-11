@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">HUR Creator AI</string>
+    <string name="tagline">One App. Unlimited Creativity.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_create">Create</string>
+    <string name="nav_projects">Projects</string>
+    <string name="nav_tools">AI Tools</string>
+    <string name="nav_profile">Profile</string>
+    <string name="firebase_ai_notice_title">Sample AI Mode Active</string>
+    <string name="firebase_ai_notice_body">Cloud Gemini AI requires Firebase AI Logic. Sample responses are shown below; local video, TTS voice, SRT captions, thumbnails, and library storage work offline on your phone.</string>
+</resources>
